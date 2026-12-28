@@ -129,9 +129,11 @@ uv run python manage.py test
 cd frontend
 cp .env.example .env.local
 # Pastikan NEXT_PUBLIC_API_URL=http://localhost:8000
-npm install
-npm run dev
+npm.cmd install
+npm.cmd run dev
 ```
+
+Di PowerShell, gunakan `npm.cmd` jika execution policy memblokir `npm.ps1`; tidak perlu mengubah execution policy.
 
 Frontend berjalan di `http://localhost:3000`.
 
